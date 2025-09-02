@@ -21,13 +21,13 @@ export default function RegionSelect() {
     >
       {/* Button */}
       <button
-        className="flex items-center gap-2 px-3 py-2 shadow-amber-50 rounded-md"
+        className="flex items-center gap-1 sm:gap-2 px-2 sm:px-3 py-1.5 sm:py-2 shadow-amber-50 rounded-md text-xs sm:text-sm"
         onMouseEnter={() => setOpen(true)}
       >
         <span>Region</span>
-        <img src={current.flag} alt={current.label} className="w-3 h-3" />
+        <img src={current.flag} alt={current.label} className="w-3 h-3 sm:w-4 sm:h-4" />
         <svg
-          className={`w-4 h-4 transition-transform ${open ? "rotate-180" : ""}`}
+          className={`w-3 h-3 sm:w-4 sm:h-4 transition-transform ${open ? "rotate-180" : ""}`}
           fill="none"
           stroke="currentColor"
           strokeWidth="2"
@@ -47,10 +47,10 @@ export default function RegionSelect() {
                 setRegion(r.code);
                 setOpen(false);
               }}
-              className="flex items-center gap-2 px-3 py-2 w-full hover:bg-blue-50"
+              className="flex items-center gap-1 sm:gap-2 px-2 sm:px-3 py-1.5 sm:py-2 w-full hover:bg-blue-50 text-xs sm:text-sm"
             >
-              <img src={r.flag} alt={r.label} className="w-3 h-3" />
-              <span className="text-sm">{r.label}</span>
+              <img src={r.flag} alt={r.label} className="w-3 h-3 sm:w-4 sm:h-4" />
+              <span>{r.label}</span>
             </button>
           ))}
         </div>

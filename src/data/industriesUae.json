@@ -9,8 +9,8 @@
     },
     "secondSection": [
       {
-        "image": "/assets/industries/bpo.jpg",
-        "title": "How JustTawk Adds Value:",
+        "image": "https://justtawk.com/ae/images/uae-img-02.jpeg",
+        "title": "How Professional Business Services Adds Value:",
         "features": [
           "Automates client follow-ups to save time",
           "Enables secure file sharing during calls",
@@ -20,7 +20,7 @@
         ]
       },
       {
-        "image": "/assets/industries/bpo-2.jpg",
+        "image": "https://justtawk.com/ae/images/uae-img-01.jpeg",
         "title": "Best features for Professional & Business Services",
         "features": [
           "Automated follow-up calls and reminders",
@@ -32,7 +32,7 @@
       }
     ],
     "thirdSection": {
-      "image": "/assets/case-studies/bpo-user.jpg",
+      "image": "https://justtawk.com/ae/images/d-img-02.png",
       "title": "Real User Story",
       "description": "As a boutique HR consultancy, JustTawk helped us handle interview coordination and candidate queriAs the founder of Al Noor HR Consultancy in Dubai, JustTawk helped us streamline interview coordination and candidate queries automatically, saving us over 10 hours weekly.",
       "author": "— Fatima Al Mansoori,",
@@ -51,8 +51,8 @@
     },
     "secondSection": [
       {
-        "image": "/assets/industries/bpo.jpg",
-        "title": "How JustTawk Adds Value:",
+        "image": "https://justtawk.com/ae/images/uae-img-02.jpeg",
+        "title": "How Health and Wellness Adds Value:",
         "features": [
           "Reduces patient no-shows with automated appointment reminders",
           "Handles common patient queries via AI-powered FAQs",
@@ -62,7 +62,7 @@
         ]
       },
       {
-        "image": "/assets/industries/bpo-2.jpg",
+        "image": "https://justtawk.com/ae/images/uae-img-01.jpeg",
         "title": "Best features for Health Wellness",
         "features": [
           "Automated appointment confirmations and reminders",
@@ -74,7 +74,7 @@
       }
     ],
     "thirdSection": {
-      "image": "/assets/case-studies/bpo-user.jpg",
+      "image": "https://justtawk.com/ae/images/d-img-01.png",
       "title": "Real User Story",
       "description":"With JustTawk, our wellness clinic in Abu Dhabi automated diet plan follow-ups and reduced no-shows by 40% in just 3 months.",
       "author": "— Dr. Omar Al Farsi,",
@@ -95,7 +95,7 @@
     "secondSection": [
       {
         "image": "/assets/industries/bpo.jpg",
-        "title": "How JustTawk Adds Value:",
+        "title": "How Technology and It Services Adds Value:",
         "features": [
           "Enables 24/7 onboarding and support without extra hires",
           "Automates product demo scheduling and support ticket routing",
@@ -139,7 +139,7 @@
     "secondSection": [
       {
         "image": "/assets/industries/bpo.jpg",
-        "title": "How JustTawk Adds Value:",
+        "title": "How Creative Media Services Adds Value:",
         "features": [
           "Automates client booking and follow-ups, freeing creatives from admin tasks",
           "Shares portfolios and updates automatically with potential clients",
@@ -181,7 +181,7 @@
     "secondSection": [
       {
         "image": "/assets/industries/bpo.jpg",
-        "title": "How JustTawk Adds Value:",
+        "title": "How Meet Fruit Vegetable Suppliers Adds Value:",
         "features": [
           "Confirms recurring orders automatically to reduce manual follow-up",
           "Shares pricing and product updates instantly through WhatsApp bots",
@@ -224,7 +224,7 @@
     "secondSection": [
       {
         "image": "/assets/industries/bpo.jpg",
-        "title": "How JustTawk Adds Value:",
+        "title": "How Automotive Services Adds Value:",
         "features": [
           "Automates service booking and appointment reminders",
           "Instantly responds to customer inquiries about services and availability",
@@ -268,7 +268,7 @@
     "secondSection": [
       {
         "image": "/assets/industries/bpo.jpg",
-        "title": "How JustTawk Adds Value:",
+        "title": "How Non Profit Social Enterprises Adds Value:",
         "features": [
           "Automates volunteer signups and donor communication",
           "Handles large volumes of donation inquiries without extra staffing",
@@ -313,7 +313,7 @@
     "secondSection": [
       {
         "image": "/assets/industries/bpo.jpg",
-        "title": "How JustTawk Adds Value:",
+        "title": "How Home Services Adds Value:",
         "features": [
           "Automates booking and scheduling for pest control, landscaping, and cleaning services",
           "Sends timely reminders to customers and service teams",
@@ -356,7 +356,7 @@
     "secondSection": [
       {
         "image": "/assets/industries/bpo.jpg",
-        "title": "How JustTawk Adds Value:",
+        "title": "How Arts Crafts Adds Value:",
         "features": [
           "Automates responses to product inquiries and order tracking",
           "Handles bookings and sales conversations via chat and voice bots",
@@ -398,7 +398,7 @@
     "secondSection": [
       {
         "image": "/assets/industries/bpo.jpg",
-        "title": "How JustTawk Adds Value:",
+        "title": "How Contracting Services Renewable Energy Sustainability Adds Value:",
         "features": [
           "Automates lead routing and qualification for solar installers, plumbers, and AMC providers",
           "Confirms service appointments and schedules follow-ups automatically",

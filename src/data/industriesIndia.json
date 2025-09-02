@@ -7,7 +7,7 @@
     },
     "secondSection": [
       {
-        "image": "/assets/industries/bpo.jpg",
+        "image": "https://justtawk.com/images/bpo1.jpeg",
         "title": "How JustTawk Adds Value:",
         "features": [
           "Automates routine client communications",
@@ -17,7 +17,7 @@
         ]
       },
       {
-        "image": "/assets/industries/bpo-2.jpg",
+        "image": "https://justtawk.com/images/bpo2.jpeg",
         "title": "Key Features for BPO",
         "features": [
           "Seamless integration with CRM systems",
@@ -28,7 +28,7 @@
       }
     ],
     "thirdSection": {
-      "image": "/assets/case-studies/bpo-user.jpg",
+      "image": "https://justtawk.com/images/bpo3.jpeg",
       "title": "Real User Story",
       "description": "Implementing JustTawk in our BPO operations led to a 20% increase in client satisfaction scores. It streamlined our communication workflows.",
       "author": "— Anita Desai,",
@@ -50,8 +50,8 @@
     },
     "secondSection": [
       {
-        "image": "/assets/industries/bpo.jpg",
-        "title": "How JustTawk Adds Value:",
+        "image": "https://justtawk.com/images/bpo4.jpeg",
+        "title": "How BFSI Adds Value:",
         "features": [
           "Automates common queries around loans, EMI options, policies, and investment products",
           "Provides secure and compliant communication workflows",
@@ -60,7 +60,7 @@
         ]
       },
       {
-        "image": "/assets/industries/bpo-2.jpg",
+        "image": "https://justtawk.com/images/bpo5.jpeg",
         "title": "Key Features for BFSI",
         "features": [
           "End-to-end encryption for conversations",
@@ -71,7 +71,7 @@
       }
     ],
     "thirdSection": {
-      "image": "/assets/case-studies/bpo-user.jpg",
+      "image": "https://justtawk.com/images/bpo3.jpeg",
       "title": "Real User Story",
       "description": "Our NBFC in Mumbai saw a dramatic reduction in call handling time after implementing JustTawk. Customers could instantly access loan status and EMI queries, while our team focused on upselling and compliance tasks",
       "author": "— Pooja Deshmukh",
@@ -92,8 +92,8 @@
     },
     "secondSection": [
       {
-        "image": "/assets/industries/bpo.jpg",
-        "title": "How JustTawk Adds Value:",
+        "image": "https://justtawk.com/images/bpo6.jpegdd",
+        "title": "How Education Adds Value:",
         "features": [
           "Automates admission inquiries and handles form submissions",
           "Responds to curriculum, fee structure, and event details 24/7",
@@ -102,7 +102,7 @@
         ]
       },
       {
-        "image": "/assets/industries/bpo-2.jpg",
+        "image": "https://justtawk.com/images/bpo7.jpegd",
         "title": "Key Features for Education",
         "features": [
           "Conversational AI on WhatsApp, website, and social",
@@ -113,7 +113,7 @@
       }
     ],
     "thirdSection": {
-      "image": "/assets/case-studies/bpo-user.jpg",
+      "image": "https://justtawk.com/images/bpo3.jpeg",
       "title": "Real User Story",
       "description": "\"““During peak admissions, our college in Pune was swamped with inquiries. JustTawk handled 80% of the FAQs, allowing our staff to focus on strategic engagement and walk-ins.””\"",
       "author": "— Sunil Patil",
@@ -135,8 +135,8 @@
     },
     "secondSection": [
       {
-        "image": "/assets/industries/bpo.jpg",
-        "title": "How JustTawk Adds Value:",
+        "image": "https://justtawk.com/images/bpo9.jpeg",
+        "title": "How Food and Beverage Adds Value:",
         "features": [
           "Shares menus, offers, and directions instantly on WhatsApp or calls",
           "Takes orders and confirms reservations without human intervention",
@@ -144,7 +144,7 @@
         ]
       },
       {
-        "image": "/assets/industries/bpo-2.jpg",
+        "image": "https://justtawk.com/images/bpo10.jpeg",
         "title": "Key Features for Food and Beverage",
         "features": [
           "Smart call redirection to available staff",
@@ -155,7 +155,7 @@
       }
     ],
     "thirdSection": {
-      "image": "/assets/case-studies/bpo-user.jpg",
+      "image": "https://justtawk.com/images/bpo3.jpeg",
       "title": "Real User Story",
       "description": "Our cloud kitchen in Delhi tripled its WhatsApp orders with JustTawk automation. It even sends order updates, helping us build trust and repeat customers.",
       "author": "— Meena Arora",
@@ -177,8 +177,8 @@
     },
     "secondSection": [
       {
-        "image": "/assets/industries/bpo.jpg",
-        "title": "How JustTawk Adds Value:",
+        "image": "https://justtawk.com/images/bpo11.jpeg",
+        "title": "How Hospitality Adds Value:",
         "features": [
           "Answers inquiries about bookings, pricing, and facilities",
           "Handles requests like late check-outs or airport transfers",
@@ -186,7 +186,7 @@
         ]
       },
       {
-        "image": "/assets/industries/bpo-2.jpg",
+        "image": "https://justtawk.com/images/bpo12.jpeg",
         "title": "Key Features for Hospitality",
         "features": [
           "Automated WhatsApp and call bots",
@@ -197,7 +197,7 @@
       }
     ],
     "thirdSection": {
-      "image": "/assets/case-studies/bpo-user.jpg",
+      "image": "https://justtawk.com/images/bpo3.jpeg",
       "title": "Real User Story",
       "description": "We operate a chain of budget hotels across Kerala. JustTawk helped us streamline queries and automate reservation confirmations—our occupancy went up by 12% in 45 days.",
       "author": "— Ashok Varma",
@@ -219,8 +219,8 @@
     },
     "secondSection": [
       {
-        "image": "/assets/industries/bpo.jpg",
-        "title": "How JustTawk Adds Value:",
+        "image": "https://justtawk.com/images/bpo1.jpeg",
+        "title": "How IT/SaaS Adds Value:",
         "features": [
           "Instantly answers setup, pricing, and subscription-related questions",
           "Supports ticketing and escalation from multiple channels",
@@ -229,7 +229,7 @@
         ]
       },
       {
-        "image": "/assets/industries/bpo-2.jpg",
+        "image": "https://justtawk.com/images/bpo2.jpeg",
         "title": "Key Features for IT/SaaS",
         "features": [
           "Integration with Jira, HubSpot, and custom CRMs",
@@ -240,7 +240,7 @@
       }
     ],
     "thirdSection": {
-      "image": "/assets/case-studies/bpo-user.jpg",
+      "image": "https://justtawk.com/images/bpo3.jpeg",
       "title": "Real User Story",
       "description": "We integrated JustTawk into our DevOps tool. Support tickets became smarter, and our small team handled 4x more customers without losing quality.",
       "author": "— Arvind Kulkarni,",
@@ -262,8 +262,8 @@
     },
     "secondSection": [
       {
-        "image": "/assets/industries/bpo.jpg",
-        "title": "How JustTawk Adds Value:",
+        "image": "https://justtawk.com/images/bpo4.jpeg",
+        "title": "How Logistics Adds Value:",
         "features": [
           "Sends automated pickup, delivery, and delay notifications",
           "Resolves last-mile issues in real time",
@@ -272,7 +272,7 @@
         ]
       },
       {
-        "image": "/assets/industries/bpo-2.jpg",
+        "image": "https://justtawk.com/images/bpo5.jpeg",
         "title": "Key Features for Logistics",
         "features": [
           "Route management alerts and ETA updates",
@@ -283,7 +283,7 @@
       }
     ],
     "thirdSection": {
-      "image": "/assets/case-studies/bpo-user.jpg",
+      "image": "https://justtawk.com/images/bpo3.jpeg",
       "title": "Real User Story",
       "description": "With JustTawk, we eliminated 80% of status-related calls. The bot shares tracking info instantly, and our support team can now focus on escalations.",
       "author": "— Ankita Sinha,",
@@ -307,8 +307,8 @@
     },
     "secondSection": [
       {
-        "image": "/assets/industries/bpo.jpg",
-        "title": "How JustTawk Adds Value:",
+        "image": "https://justtawk.com/images/bpo6.jpeg",
+        "title": "How Manufacturing Adds Value:",
         "features": [
           "Handles inquiries about order status and dispatch times",
           "Sends alerts for production updates and delays",
@@ -317,7 +317,7 @@
         ]
       },
       {
-        "image": "/assets/industries/bpo-2.jpg",
+        "image": "https://justtawk.com/images/bpo7.jpeg",
         "title": "Key Features for Manufacturing",
         "features": [
           "WhatsApp-based vendor alerts and updates",
@@ -328,7 +328,7 @@
       }
     ],
     "thirdSection": {
-      "image": "/assets/case-studies/bpo-user.jpg",
+      "image": "https://justtawk.com/images/bpo3.jpeg",
       "title": "Real User Story",
       "description": "From order status to field service queries, JustTawk streamlined our entire external communication. Our channel partners are more informed and responsive.",
       "author": "— Vinay Tripathi,",
@@ -354,8 +354,8 @@
     },
     "secondSection": [
       {
-        "image": "/assets/industries/bpo.jpg",
-        "title": "How JustTawk Adds Value:",
+        "image": "https://justtawk.com/images/bpo9.jpeg",
+        "title": "How Retail Adds Value:",
         "features": [
           "Sends automated order confirmations and tracking info",
           "Provides support for return/exchange and store information",
@@ -364,7 +364,7 @@
         ]
       },
       {
-        "image": "/assets/industries/bpo-2.jpg",
+        "image": "https://justtawk.com/images/bpo10.jpeg",
         "title": "Key Features for Retail",
         "features": [
           "Multi-location support for retail chains",

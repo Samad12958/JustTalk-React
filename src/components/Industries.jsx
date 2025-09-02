@@ -23,7 +23,7 @@ export default function Industries() {
           <li key={ind.slug} className="whitespace-nowrap px-3 py-2">
             <Link
               to={`/industry/${ind.slug}`}
-              className="hover:text-red-400"
+              className="hover:text-[#C26464]"
             >
               {ind.slug}
             </Link>
