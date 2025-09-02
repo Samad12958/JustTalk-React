@@ -7,6 +7,8 @@ import Features from "../pages/Features";
 import Pricing from "../pages/Pricing";
 import IndustryDetail from "../pages/IndustryDetail";
 import NotFound from "../pages/NotFound";
+import PrivacyPolicy from "../pages/Privacy";
+import UserStories from "../pages/UserStories";
 
 
 export default function AppRoutes() {
@@ -19,6 +21,8 @@ export default function AppRoutes() {
       <Route path="/pricing" element={<Pricing />} />
       <Route path="/contact" element={<Contact />} />
       <Route path="/about" element={<About />} />
+      <Route path="/privacy/policy" element={<PrivacyPolicy/>} />
+      <Route path="/user-stories" element={<UserStories/>} />
       <Route path="*" element={<NotFound />} />
     </Routes>
   );

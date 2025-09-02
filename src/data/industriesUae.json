@@ -94,7 +94,7 @@
      },
     "secondSection": [
       {
-        "image": "/assets/industries/bpo.jpg",
+        "image": "https://justtawk.com/ae/images/uae-img-03.jpeg",
         "title": "How Technology and It Services Adds Value:",
         "features": [
           "Enables 24/7 onboarding and support without extra hires",
@@ -105,7 +105,7 @@
         ]
       },
       {
-        "image": "/assets/industries/bpo-2.jpg",
+        "image": "https://justtawk.com/ae/images/uae-img-04.jpeg",
         "title": "Best features for Technology IT Services",
         "features": [
           "AI voice bots for onboarding and support",
@@ -117,7 +117,7 @@
       }
     ],
     "thirdSection": {
-      "image": "/assets/case-studies/bpo-user.jpg",
+      "image": "https://justtawk.com/ae/images/d-img-01.png",
       "title": "Real User Story",
       "description":"At TechnoSol Dubai, we scaled customer support across three time zones using JustTawk, without hiring additional agents.",
       "author": "— Saeed Al Hashmi",
@@ -138,7 +138,7 @@
     },
     "secondSection": [
       {
-        "image": "/assets/industries/bpo.jpg",
+        "image": "https://justtawk.com/ae/images/uae-img-06.jpeg",
         "title": "How Creative Media Services Adds Value:",
         "features": [
           "Automates client booking and follow-ups, freeing creatives from admin tasks",
@@ -149,7 +149,7 @@
         ]
       },
       {
-        "image": "/assets/industries/bpo-2.jpg",
+        "image": "https://justtawk.com/ae/images/uae-img-05.jpeg",
         "title": "Best features for Creative Media Services",
         "features": [
           "Automated client booking and reminders",
@@ -161,7 +161,7 @@
       }
     ],
     "thirdSection": {
-      "image": "/assets/case-studies/bpo-user.jpg",
+      "image": "https://justtawk.com/ae/images/d-img-02.png",
       "title": "Real User Story",
       "description":"As a freelance photographer in Sharjah, JustTawk booked 3 new clients while I was on a shoot. It’s like having a silent studio manager",
       "author": "— Aisha Al Zaabi,",
@@ -180,7 +180,7 @@
     },
     "secondSection": [
       {
-        "image": "/assets/industries/bpo.jpg",
+        "image": "https://justtawk.com/ae/images/uae-img-07.jpeg",
         "title": "How Meet Fruit Vegetable Suppliers Adds Value:",
         "features": [
           "Confirms recurring orders automatically to reduce manual follow-up",
@@ -191,7 +191,7 @@
         ]
       },
       {
-        "image": "/assets/industries/bpo-2.jpg",
+        "image": "https://justtawk.com/ae/images/uae-img-08.jpeg",
         "title": "Best features for Meat Fruit Vegetable Suppliers",
         "features": [
           "Automated order confirmation and tracking",
@@ -203,7 +203,7 @@
       }
     ],
     "thirdSection": {
-      "image": "/assets/case-studies/bpo-user.jpg",
+      "image": "https://justtawk.com/ae/images/d-img-01.png",
       "title": "Real User Story",
       "description":"Our organic produce delivery service in Dubai now handles over 100 orders daily through JustTawk’s smart WhatsApp bot.",
       "author": "— Hassan Al Khalifa",
@@ -223,7 +223,7 @@
     },
     "secondSection": [
       {
-        "image": "/assets/industries/bpo.jpg",
+        "image": "https://justtawk.com/ae/images/uae-img-09.jpeg",
         "title": "How Automotive Services Adds Value:",
         "features": [
           "Automates service booking and appointment reminders",
@@ -234,7 +234,7 @@
         ]
       },
       {
-        "image": "/assets/industries/bpo-2.jpg",
+        "image": "https://justtawk.com/ae/images/uae-img-10.jpeg",
         "title": "Best features for Automotive Services",
         "features": [
           "Automated service booking and reminders",
@@ -246,7 +246,7 @@
       }
     ],
     "thirdSection": {
-      "image": "/assets/case-studies/bpo-user.jpg",
+      "image": "https://justtawk.com/ae/images/d-img-01.png",
       "title": "Real User Story",
       "description":"At Sharjah Auto Care, our customers book car servicing via WhatsApp, and missed calls have dropped by 90%.",
       "author": "— Rashed Al Mazrouei",
@@ -256,8 +256,6 @@
   
   },
 
-
-  
      {
    "slug": "Non Profit Social Enterprises",
     "firstSection": {
@@ -267,7 +265,7 @@
     },
     "secondSection": [
       {
-        "image": "/assets/industries/bpo.jpg",
+        "image": "https://justtawk.com/ae/images/uae-img-02.jpeg",
         "title": "How Non Profit Social Enterprises Adds Value:",
         "features": [
           "Automates volunteer signups and donor communication",
@@ -278,7 +276,7 @@
         ]
       },
       {
-        "image": "/assets/industries/bpo-2.jpg",
+        "image": "https://justtawk.com/ae/images/uae-img-01.jpeg",
         "title": "Best features for Non Profit Social Enterprises",
         "features": [
           "Automated volunteer and donor signup processing",
@@ -290,7 +288,7 @@
       }
     ],
     "thirdSection": {
-      "image": "/assets/case-studies/bpo-user.jpg",
+      "image": "https://justtawk.com/ae/images/d-img-02.png",
       "title": "Real User Story",
       "description":"With JustTawk, Emirates Charity Foundation in Dubai processed over 1,000 donation queries during Ramadan without hiring extra staff.",
       "author": "— Layla Al Suwaidi",
@@ -312,7 +310,7 @@
     },
     "secondSection": [
       {
-        "image": "/assets/industries/bpo.jpg",
+        "image": "https://justtawk.com/ae/images/uae-img-03.jpeg",
         "title": "How Home Services Adds Value:",
         "features": [
           "Automates booking and scheduling for pest control, landscaping, and cleaning services",
@@ -323,7 +321,7 @@
         ]
       },
       {
-        "image": "/assets/industries/bpo-2.jpg",
+        "image": "https://justtawk.com/ae/images/uae-img-04.jpeg",
         "title": "Best features for Home Services",
         "features": [
           "Automated booking and scheduling",
@@ -335,7 +333,7 @@
       }
     ],
     "thirdSection": {
-      "image": "/assets/case-studies/bpo-user.jpg",
+      "image": "https://justtawk.com/ae/images/d-img-01.png",
       "title": "Real User Story",
       "description":"Clients now book pest control via WhatsApp at midnight, and we wake up to confirmed jobs here in Abu Dhabi.",
       "author": "— Khalid Al Nuaimi,",
@@ -355,7 +353,7 @@
     },
     "secondSection": [
       {
-        "image": "/assets/industries/bpo.jpg",
+        "image": "https://justtawk.com/ae/images/uae-img-05.jpeg",
         "title": "How Arts Crafts Adds Value:",
         "features": [
           "Automates responses to product inquiries and order tracking",
@@ -366,7 +364,7 @@
         ]
       },
       {
-        "image": "/assets/industries/bpo-2.jpg",
+        "image": "https://justtawk.com/ae/images/uae-img-06.jpeg",
         "title": "Best features for Arts Crafts",
         "features": [
           "AI-powered chat and voice response for inquiries",
@@ -378,7 +376,7 @@
       }
     ],
     "thirdSection": {
-      "image": "/assets/case-studies/bpo-user.jpg",
+      "image": "https://justtawk.com/ae/images/d-img-02.png",
       "title": "Real User Story",
       "description":"I stopped missing Instagram DMs in Dubai. JustTawk now answers, shares prices, and closes orders for my handmade crafts.",
       "author": "— Sara Al Qassimi,",
@@ -397,7 +395,7 @@
     },
     "secondSection": [
       {
-        "image": "/assets/industries/bpo.jpg",
+        "image": "https://justtawk.com/ae/images/uae-img-07.jpeg",
         "title": "How Contracting Services Renewable Energy Sustainability Adds Value:",
         "features": [
           "Automates lead routing and qualification for solar installers, plumbers, and AMC providers",
@@ -408,7 +406,7 @@
         ]
       },
       {
-        "image": "/assets/industries/bpo-2.jpg",
+        "image": "https://justtawk.com/ae/images/uae-img-08.jpeg",
         "title": "Best features for Contracting Services Renewable Energy Sustainability",
         "features": [
           "AI lead routing and qualification",
@@ -420,7 +418,7 @@
       }
     ],
     "thirdSection": {
-      "image": "/assets/case-studies/bpo-user.jpg",
+      "image": "https://justtawk.com/ae/images/d-img-01.png",
       "title": "Real User Story",
       "description":"We cut lead response time from 6 hours to 15 minutes using JustTawk’s automation at GreenTech Solutions, Dubai..",
       "author": "— Mohammed Al Habsi,",
