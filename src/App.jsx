@@ -1,7 +1,8 @@
-import Navbar from "./components/Navbar";
-import Footer from "./components/Footer";
+import Navbar from "./components/Navbar/Navbar";
+import Footer from "./components/Navbar/Footer";
 import AppRoutes from "./routes/AppRoutes";
 import { RegionProvider } from "./context/RegionContext";
+
 
 export default function App() {
   return (

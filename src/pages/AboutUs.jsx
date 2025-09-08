@@ -1,8 +1,13 @@
+
+import Section1 from '../components/AboutUs/Section1'
+import Section2 from "../components/AboutUs/Section2"
+
+
 export default function AboutUs(){
     return (
-        <div>
-            <h1>About Us</h1>
-            <p>This is the About Us page.</p>
+        <div className='relative bg-gradient-to-b from-[#FAFAFC] to-[#F7F6E8]'>
+            <Section1/>
+            <Section2/>
         </div>
     )
 }

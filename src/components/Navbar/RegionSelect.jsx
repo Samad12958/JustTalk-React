@@ -1,0 +1,52 @@
+
+import { useState } from "react";
+import { useRegion } from "../../context/RegionContext";
+import indiaFlag from "../../assets/images/india-flag.png";
+import uaeFlag from "../../assets/images/uae-flag.png";
+
+const regions = [
+  { code: "india", label: "India", flag: indiaFlag },
+  { code: "uae", label: "UAE", flag: uaeFlag },
+];
+
+export default function RegionSelect() {
+  const { region, setRegion } = useRegion();
+  const [open, setOpen] = useState(false);
+  const current = regions.find((r) => r.code === region);
+
+  return (
+    <div
+      className="relative"
+      onMouseLeave={() => setOpen(false)}
+    >
+      {/* Button */}
+      <button
+        className="flex items-center gap-1 sm:gap-2 px-2 sm:px-3 py-1.5 sm:py-2 text-black bg-[#E7E6E6] rounded-2xl px-4 py-1  shadow-amber-50 text-xs sm:text-sm hover:cursor-pointer"
+        onClick={() => setOpen(true)}
+      >
+        <span>Region</span>
+        <img src={current.flag} alt={current.label} className="w-3 h-3 sm:w-4 sm:h-4" />
+        
+      </button>
+
+      {/* Drop-down – same width as button */}
+      {open && (
+        <div className="absolute top-full left-0 w-full bg-white rounded-b-md shadow z-20">
+          {regions.map((r) => (
+            <button
+              key={r.code}
+              onClick={() => {
+                setRegion(r.code);
+                setOpen(false);
+              }}
+              className="flex items-center gap-1 sm:gap-2 px-2 sm:px-3 py-1.5 sm:py-2 w-full hover:bg-blue-50 text-xs sm:text-sm"
+            >
+              <img src={r.flag} alt={r.label} className="w-3 h-3 sm:w-4 sm:h-4" />
+              <span>{r.label}</span>
+            </button>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
