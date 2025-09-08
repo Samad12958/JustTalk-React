@@ -1,8 +1,17 @@
 
 
+import CustomAccordion from "../Commans/CustomAccordian";
+import { useRegion } from "../../context/RegionContext"
+
+export default function KeyFeatures() {
+
+   const { region } = useRegion();
+
+   
+
 const items = [
   {
-    title: "Affordable at just ₹4,999 / month",
+    title: region === "india" ? "Affordable at just ₹4,999 / month" : "Affordable at just  AED 499/month",
     content:
       "AI-powered call center solution\n" +
       "Advanced analytics & reporting\n" +
@@ -35,10 +44,6 @@ const items = [
   },
 ];
 
-
-import CustomAccordion from "../Commans/CustomAccordian";
-
-export default function KeyFeatures() {
   return (
     <section className="py-20 px-4 md:px-8">
       <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
@@ -54,7 +59,7 @@ export default function KeyFeatures() {
         {/* Image */}
         <div className="flex items-center justify-center">
           <img
-            src="https://justtawk.com/images/img-2.png"
+            src={`${region === "india" ? "https://justtawk.com/images/img-2.png":"https://justtawk.com/ae/images/ae-call-01.png" } `}
             alt="Dashboard preview"
             className="w-full max-w-md h-auto object-contain rounded-2xl shadow-lg"
           />

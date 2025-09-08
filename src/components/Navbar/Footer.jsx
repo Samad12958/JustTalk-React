@@ -1,8 +1,13 @@
 import React from 'react';
 import JustTalkLogo from "../../assets/images/just-talk-logo.png";
 import { Link } from 'react-router-dom';
+import {useRegion} from "../../context/RegionContext"
 
 export default function Footer() {
+  const {region} = useRegion();
+
+
+
   return (
     <footer className="bg-gradient-to-br from-pink-50 to-purple-50 pt-16 pb-8 relative overflow-hidden">
       {/* Decorative background elements */}
@@ -95,7 +100,7 @@ export default function Footer() {
             <ul className="space-y-3 text-gray-600">
               <li><Link to="/about" className="hover:underline transition-colors">About Us</Link></li>
               <li><Link to="/contact" className="hover:underline transition-colors">Contact Us</Link></li>
-              {/* <li><Link to="/privacy/policy" className="hover:underline transition-colors">Privacy & Policy</Link></li> */}
+              {region === "uae" &&  <li><Link to="/privacy/policy" className="hover:underline transition-colors">Privacy & Policy</Link></li>}
             </ul>
           </div>
         </div>

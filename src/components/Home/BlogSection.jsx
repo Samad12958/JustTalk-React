@@ -1,8 +1,15 @@
 
+
 import { Card, CardContent, CardHeader, CardTitle } from "../ui/card";
+import { useRegion } from "../../context/RegionContext";
 
 export default function BlogSection() {
-  const blogs = [
+  const { region } = useRegion();
+
+  /* -------------------------------------------------
+   * INDIA BLOGS (old structure)
+   * ------------------------------------------------- */
+  const indiaBlogs = [
     {
       image: "https://justtawk.com/images/blog-02.png",
       heading: "Real Estate Agency Enhances Lead Conversion",
@@ -53,6 +60,59 @@ export default function BlogSection() {
     },
   ];
 
+  /* -------------------------------------------------
+   * UAE BLOGS (new structure)
+   * ------------------------------------------------- */
+  const uaeBlogs = [
+    {
+      image: "https://justtawk.com/ae/images/ae-blog-01.png",
+      heading: "The Emirati Boutique Owner – Dubai",
+      features: [
+        "Fatima, who runs a high-end Abaya boutique in Dubai, struggled with managing customer calls during prayer hours and late-night inquiries from international customers.",
+        "After switching to JustTawk, her boutique now offers 24/7 customer support with AI, automatically handles WhatsApp and voice queries, and has seen a 40% rise in completed orders.",
+      ],
+      bottomText: "“Now I can serve my clients even when the shop is closed. JustTawk became my second shop assistant!”",
+    },
+    {
+      image: "https://justtawk.com/ae/images/ae-blog-02.png",
+      heading: "The Tech Startup – Abu Dhabi",
+      features: [
+        "A SaaS company in Hub71, Abu Dhabi had a lean team but frequent support queries from trial users.",
+        "With JustTawk, they automated Tier-1 queries, integrated CRM with their support bot, and focused developers on product-building instead of support.",
+      ],
+      bottomText: "“It saved us hiring a full-time support agent. Our users are happier and we have time to build.”",
+    },
+    {
+      image: "https://justtawk.com/ae/images/ae-blog-03.png",
+      heading: "The Wellness Coach – Sharjah",
+      features: [
+        "Amina, a freelance health coach in Sharjah, was overwhelmed managing DMs, appointment bookings, and follow-ups.",
+        "JustTawk helped her automatically reply to client inquiries 24/7, schedule appointments via chatbot, and provide a seamless, branded experience.",
+      ],
+      bottomText: "“Clients think I have a team now — it’s just me and JustTawk!”",
+    },
+    {
+      image: "https://justtawk.com/ae/images/ae-blog-04.png",
+      heading: "The Logistics Company – Jebel Ali",
+      features: [
+        "A growing logistics firm was missing customer calls during peak delivery hours and Fridays.",
+        "With JustTawk, they handled all shipment inquiries with AI, gave live call access to managers on mobile, and improved delivery communication accuracy.",
+      ],
+      bottomText: "“We no longer miss critical calls from clients. It's like having a dispatch assistant in the cloud.”",
+    },
+    {
+      image: "https://justtawk.com/ae/images/ae-blog-05.png",
+      heading: "The Luxury Property Consultant – Dubai Marina",
+      features: [
+        "Omar, a solo real estate agent, was losing leads while on site visits or when clients called after hours.",
+        "With JustTawk, he captured every inquiry via call and chat, sent property listings through automation, and focused on closing deals, not answering the phone.",
+      ],
+      bottomText: "“Now, I never lose a lead — even if I’m showing another property.”",
+    },
+  ];
+
+  const blogs = region === "india" ? indiaBlogs : uaeBlogs;
+
   return (
     <section className="py-20 px-4 md:px-8 bg-[#F6F4EF]">
       <h1 className="text-4xl text-center font-medium text-[#332C5C] mb-12">
@@ -82,13 +142,29 @@ export default function BlogSection() {
               </CardTitle>
             </CardHeader>
 
-            <CardContent className="space-y-4 text-sm text-gray-700 px-6 pb-6">
-              <p><span className="font-medium">User:</span> {b.user}</p>
-              <p><span className="font-medium">Challenge:</span> {b.challenge}</p>
-              <p><span className="font-medium">Solution:</span> {b.solution}</p>
-              <p><span className="font-medium">Outcome:</span> {b.outcome}</p>
+            <CardContent className="px-6 pb-6 text-sm text-gray-700 space-y-3">
+              {/* --------------- INDIA --------------- */}
+              {region === "india" && (
+                <>
+                  <p><span className="font-medium">User:</span> {b.user}</p>
+                  <p><span className="font-medium">Challenge:</span> {b.challenge}</p>
+                  <p><span className="font-medium">Solution:</span> {b.solution}</p>
+                  <p><span className="font-medium">Outcome:</span> {b.outcome}</p>
+                </>
+              )}
+
+              {/* --------------- UAE --------------- */}
+              {region === "uae" && (
+                <>
+                  {b.features.map((line, i) => (
+                    <p key={i}>{line}</p>
+                  ))}
+                  <p className="italic text-[#332C5C] font-bold mt-3">{b.bottomText}</p>
+                </>
+              )}
             </CardContent>
           </Card>
+
         ))}
       </div>
     </section>

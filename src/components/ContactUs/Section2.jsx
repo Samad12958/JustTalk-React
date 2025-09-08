@@ -1,7 +1,10 @@
 import { useState } from "react";
 import { CheckCircle, AlertCircle } from "lucide-react"; 
+import { useRegion } from  "../../context/RegionContext"
 
 export default function Section2() {
+  const {region} = useRegion();
+
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -70,7 +73,7 @@ export default function Section2() {
         {/* Left Side - Image */}
         <div className="flex justify-center lg:justify-end">
           <img
-            src="https://justtawk.com/images/img-06.jpeg"
+            src={ region === "india" ? "https://justtawk.com/images/img-06.jpeg" : "https://justtawk.com/ae/images/contact-01.png"}
             alt="Office"
             className="rounded-lg shadow-md w-full max-w-lg object-cover"
           />

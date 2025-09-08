@@ -1,7 +1,7 @@
 
 import Card from "../Card";
 
-export default function Section2() {
+export default function Section3() {
 
     const cards = [
         { image: "https://justtawk.com/images/solution-06.png", heading: "Inbound Call Management", para: "Manage all incoming calls efficiently through a centralized platform." },

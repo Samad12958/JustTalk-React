@@ -26,7 +26,7 @@ export default function Features(){
                   subtitle="Just Tawk helps businesses assign specific roles and permissions to enhance efficiency"
                   items={roleItems}
                 />
-
+              
                 <Part2/>
 
         </div>

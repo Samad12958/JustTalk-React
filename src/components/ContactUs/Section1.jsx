@@ -1,5 +1,9 @@
+import { useRegion } from  "../../context/RegionContext"
 
 export default function Section1() {
+   const {region} = useRegion();
+
+
 
    const cardItems = [
     {

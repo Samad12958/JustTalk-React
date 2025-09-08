@@ -1,10 +1,12 @@
 import { useNavigate } from "react-router-dom";
 import { Button } from "../ui/button";
+import { useRegion } from "../../context/RegionContext"
 
 
 export default function CaseStudy() {
 
   const navigate = useNavigate();
+  const {region} = useRegion();
 
   return (
     <section className="py-20 px-4 md:px-8 bg-white">
@@ -47,7 +49,7 @@ export default function CaseStudy() {
         {/* RIGHT: IMAGE */}
         <div className="flex justify-center">
           <img
-            src="https://justtawk.com/images/img-3.png"
+            src={`${region === "india" ? "https://justtawk.com/images/img-3.png":"https://justtawk.com/ae/images/ae-call-02.png" }  `}
             alt="Case study"
             className="w-full max-w-md h-auto object-contain rounded-2xl shadow-lg"
           />

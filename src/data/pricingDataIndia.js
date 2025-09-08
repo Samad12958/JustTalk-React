@@ -1,5 +1,5 @@
 
-export const pricingPlans = [
+export const pricingPlansForIndia = [
   {
     "id": 1,
     "name": "StartUp Plan",

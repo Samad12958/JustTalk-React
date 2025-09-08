@@ -1,16 +1,15 @@
 
 import { Card, CardContent, CardHeader, CardTitle } from "../ui/card";
-import Icon from "../../assets/images/arrow-right6.svg";
 
 const channels = [
-  { title: "Inbound Calls", desc: "Handle customer interactions efficiently through dedicated phone support.", icon: Icon },
-  { title: "Email", desc: "Manage customer queries and feedback seamlessly via email communication.", icon: Icon },
-  { title: "WhatsApp", desc: "Provide instant support and updates through WhatsApp messaging.", icon: Icon },
-  { title: "SMS", desc: "Stay connected with concise and timely SMS notifications.", icon: Icon },
-  { title: "IVR (Interactive Voice Response)", desc: "Automate customer interactions with intelligent voice response systems.", icon: Icon },
-  { title: "Chatbots", desc: "Deliver instant assistance and solutions through AI-powered chatbots.", icon: Icon },
-  { title: "Social Media", desc: "Engage customers directly on their preferred social platforms.", icon: Icon },
-  { title: "Ticket Forms", desc: "Streamline issue tracking and resolution with structured ticket forms.", icon: Icon },
+  { title: "Inbound Calls", desc: "Handle customer interactions efficiently through dedicated phone support.", icon : "https://justtawk.com/ae/images/phone.svg"},
+  { title: "Email", desc: "Manage customer queries and feedback seamlessly via email communication.", icon: "https://justtawk.com/ae/images/email.svg"},
+  { title: "WhatsApp", desc: "Provide instant support and updates through WhatsApp messaging.", icon: "https://justtawk.com/ae/images/whatsapp3.svg"},
+  { title: "SMS", desc: "Stay connected with concise and timely SMS notifications.", icon:"https://justtawk.com/ae/images/sms.svg" },
+  { title: "IVR (Interactive Voice Response)", desc: "Automate customer interactions with intelligent voice response systems.", icon: "https://justtawk.com/ae/images/obd.svg" },
+  { title: "Chatbots", desc: "Deliver instant assistance and solutions through AI-powered chatbots.", icon: "https://justtawk.com/ae/images/chatbot.svg" },
+  { title: "Social Media", desc: "Engage customers directly on their preferred social platforms.", icon: "https://justtawk.com/ae/images/social.svg"},
+  { title: "Ticket Forms", desc: "Streamline issue tracking and resolution with structured ticket forms.", icon: "https://justtawk.com/ae/images/chatbot.svg" },
 ];
 
 export default function OmnichannelCards() {
